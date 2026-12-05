@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Darya 👋
 
-<!--
-**dorushkaa/dorushkaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year Applied Machine Learning student at Financial University.
 
-Here are some ideas to get you started:
+I'm interested in Data Science, Machine Learning, Artificial Intelligence and Data Automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical skills
+
+- **Programming:** Python, SQL (basic)
+- **Data Analysis:** Pandas, NumPy
+- **Machine Learning:** Linear Regression, Logistic Regression, Decision Trees, KNN, SVM, Naive Bayes, MLP
+- **Data Processing:** Data Cleaning, REST API, Web Scraping
+- **Tools:** Jupyter Notebook, PyCharm, Microsoft Excel
+
+## Currently working on
+
+- Esports data analysis and match outcome prediction
+- Developing practical machine learning skills
+- Building my Data Science portfolio
+
+## Professional interests
+
+- Data Science & Machine Learning
+- AI in Healthcare and Neuroscience
+- Data Analysis and Automation
+
+Open to internship opportunities in Data Science, Machine Learning and Data & Digital.
