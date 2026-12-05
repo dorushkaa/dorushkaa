@@ -1,4 +1,4 @@
-# Hi, I'm Darya 👋
+Hi, I'm Darya
 
 I'm a second-year Applied Machine Learning student at Financial University.
 
